@@ -1,0 +1,10 @@
+Public TCGA colorectal adenocarcinoma whole-slide image used in the example:
+
+  Case / Slide ID : TCGA-AA-3516 (Primary Tumor diagnostic H&E slide, TCGA-COAD)
+  Download Portal : https://portal.gdc.cancer.gov/
+  Query           : Cases -> Case ID = "TCGA-AA-3516" -> Biospecimen / Slide Image (.svs, DX diagnostic slide)
+
+Pre-extracted, sanitized UNI2-h 112-um embeddings (3,343 tiles) for this public
+slide are bundled directly at example_data/TCGA-AA-3516.h5 so that the full
+PathTopo downstream pipeline can be executed without downloading raw SVS files
+or gated foundation-model weights.

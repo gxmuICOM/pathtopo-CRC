@@ -1,0 +1,43 @@
+{
+  "slide_id": "TCGA-AA-3516",
+  "input_file": "TCGA-AA-3516.h5",
+  "input_sha256": "5d207afab1c2f4ee83d2b3dd69c092e0482417d25c1d8b1482f925c68a308908",
+  "device": "cpu",
+  "python_version": "3.10.20",
+  "package_versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "scikit-image": "0.25.2",
+    "h5py": "3.16.0",
+    "torch": "2.9.1+cu130",
+    "matplotlib": "3.10.9"
+  },
+  "reference_sha256": {
+    "tissue_probe_weights.npz": "9b7cd170d247acd8a8a5abc30b1cc904e38a9677e48f808433560b58eba922c2",
+    "pathway_ensemble_seed17.pt": "3aba40a60fbc39864d7fd48f3abb5610cb6fb9e6bb330a18a3f31a01d01dc9b6",
+    "pathway_ensemble_seed29.pt": "d6ca012eac959de1f4efc84e04310f94971fc5b5dd365ad53fc2f01682365b0f",
+    "pathway_ensemble_seed43.pt": "979345db95e80dd87cbe4877b62c986808a419fa6975c78f50cc88fd81e16748",
+    "modules.json": "4db0491d3f587f47cc4f4b98a05dc6afbbba7ea8faf06c8a7da036d43e340d70",
+    "state_centers_K4.json": "fa770d336610fea66f257a05264caecddf040810c804ebdb0b54a0416f002a01",
+    "indicator_definitions.csv": "b4996066f52b3e8cbb37dc6527cf93c30b047c8d19e95603a333e3607096aa55"
+  },
+  "code_sha256": {
+    "wsi_and_compartments.py": "8acc0d3e5ef9271bbfa6a6652a3d48bc723d049baf71f2a8683cacba84a55b23",
+    "pathway_and_states.py": "9760d35269856b60a19ca8787bb003a7e88304a1d5258019b402f2ba1693256e",
+    "pathtopo_feature_engine.py": "912e9ea646bac347d85e561d0e59e1c315ab9b2dee3d7f06ff82af2d2db4056b",
+    "clinical_and_counterfactual.py": "a70b5bb157e7c84dbdf88f2e79377e2aa361b05024f716ae2bce41f5a31f3dbf",
+    "multiomics_and_mechanisms.py": "97cd6981e28b3a6b9ca87d8aac9082c32cd62a5725b90f77f04f80ffdd12ffeb",
+    "run_public_example.py": "d90db2a527d954f340da825fe507740f41064b03b26dd0ce6c6bd4a514050754"
+  },
+  "output_sha256": {
+    "tile_predictions.csv": "9c8131cb70ccd9704226f8c5673bce863ad04b00c79619e7dbdd7e9f273fb810",
+    "pathtopo_178_features.csv": "8107ea2327b7cbb114e886b786b01b78d78bf866da419aa2aad6b68050fcbea2",
+    "pathtopo_12_indicators.csv": "7f3de1b4254d8c26a76267435830b65d87dd7ea72953d16ebcfd7181e3e313b6",
+    "counterfactual_edits.csv": "9635faba453ad26a00c89ce982ffd168bac0d555279e1a75bee49a56a786d183",
+    "wsi_pathtopo_overview.png": "442fd6c2ad32954b1c6acfa7d94be54d39e9d23467d26a3fd202e64a84f91e4c",
+    "slide_summary.json": "95d80656f64a3fdc8d1277aa63940318e54909fe4b321e10341fdf2b57142cac"
+  },
+  "elapsed_seconds": 3.48,
+  "scope": "Method-level reproducibility run on a public TCGA colorectal cancer slide. Private hospital clinical cohorts are not distributed."
+}

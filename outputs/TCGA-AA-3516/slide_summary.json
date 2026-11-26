@@ -1,0 +1,47 @@
+{
+  "slide_id": "TCGA-AA-3516",
+  "grid_shape_rows_cols": [
+    254,
+    72
+  ],
+  "compartment_qc": {
+    "n_patches": 3343,
+    "core": 928,
+    "margin_in": 85,
+    "margin_out": 853,
+    "margin_total": 938,
+    "band_luminal": 1235,
+    "other_tissue": 242,
+    "tumour_region": 2248,
+    "host_side_fraction": 0.06439393939393939,
+    "qc_passed": true
+  },
+  "state_fractions_whole_slide": {
+    "Cell-cycle": 0.30691,
+    "Metabolic-stress": 0.329345,
+    "Inflammatory-EMT": 0.167215,
+    "Low-activity": 0.19653
+  },
+  "state_abundances": {
+    "n_region": 2248.0,
+    "n_tumour_bed": 3101.0,
+    "bed_state3": 0.329249,
+    "dom_state3": 0.493107,
+    "bed_state1": 0.348597,
+    "dom_state1": 0.506893,
+    "bed_state2": 0.150274,
+    "dom_state2": 0.466466
+  },
+  "peri_island_zones": {
+    "n_cell_cycle_islands": 54,
+    "island_interior_tiles": 40,
+    "island_edge_tiles": 790,
+    "inter_island_tiles": 598,
+    "periphery_tiles": 669
+  },
+  "indicators_computable": {
+    "retained_178": "159/178",
+    "prognostic_12": "12/12"
+  },
+  "index_note": "The composite PathTopo index requires within-cohort z-standardization across a multi-patient cohort (see compute_pathtopo_index() in pathtopo_feature_engine.py). Raw values for all 12 indicators are exported in pathtopo_12_indicators.csv."
+}

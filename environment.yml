@@ -1,0 +1,15 @@
+name: pathtopo-crc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - openslide
+  - pip:
+      - -r requirements.txt
+
+# Install in a clean environment:
+#   conda env create -f environment.yml
+#   conda activate pathtopo-crc
+# For GPU execution of raw WSI UNI2-h feature extraction, install a CUDA-matched
+# PyTorch wheel from https://pytorch.org/get-started/locally/.

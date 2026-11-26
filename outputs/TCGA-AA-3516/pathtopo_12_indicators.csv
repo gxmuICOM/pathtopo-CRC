@@ -1,0 +1,13 @@
+indicator_id,indicator_name,spatial_theme,risk_direction,value
+R6.C04,Inflammatory-EMT singleton fraction,Theme 1: Inflammatory-EMT fragmentation,+1 (higher = higher mortality risk),0.09871244635193133
+R6.C01,Inflammatory-EMT small-island fraction,Theme 1: Inflammatory-EMT fragmentation,+1 (higher = higher mortality risk),0.1781115879828326
+R6.K03,Inflammatory-EMT island-size entropy,Theme 1: Inflammatory-EMT fragmentation,-1 (higher = lower mortality risk),1.2719281993223024
+R1.C02,Inflammatory-EMT lacunarity decay,Theme 1: Inflammatory-EMT fragmentation,-1 (higher = lower mortality risk),-0.362475375491271
+R1.C01,Cell-cycle lacunarity decay,Theme 2: Cell-cycle vs Metabolic-stress territory,-1 (higher = lower mortality risk),-0.18312004959633355
+R2.S01,Cell-cycle territory mean degree,Theme 2: Cell-cycle vs Metabolic-stress territory,-1 (higher = lower mortality risk),7.846153846153846
+R6.A02,Cell-cycle desert fraction,Theme 2: Cell-cycle vs Metabolic-stress territory,+1 (higher = higher mortality risk),0.006362672322375398
+R2.S02,Metabolic-stress territory mean degree,Theme 2: Cell-cycle vs Metabolic-stress territory,+1 (higher = higher mortality risk),8.0
+R4.A02,Metabolic-stress coarse-grain retention,Theme 2: Cell-cycle vs Metabolic-stress territory,+1 (higher = higher mortality risk),0.6014644351464435
+R2.U04,Cell-cycle–Metabolic-stress boundary immunity,Theme 2: Cell-cycle vs Metabolic-stress territory,-1 (higher = lower mortality risk),-0.09914362736452981
+R6.A07,Cell-cycle-island dispersion,Theme 3: Spacing of Cell-cycle islands,+1 (higher = higher mortality risk),0.07323076923076924
+R4.D01,Cell-cycle-island dispersion (unconstrained),Theme 3: Spacing of Cell-cycle islands,+1 (higher = higher mortality risk),0.08711111111111111
